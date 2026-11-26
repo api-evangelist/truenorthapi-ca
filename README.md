@@ -72,7 +72,7 @@ TrueNorth API provides business data for Canada and Australia through a single k
 
 Everything profiled for TrueNorth API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/truenorthapi-ca/](https://apis.io/providers/truenorthapi-ca/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (23)
 
 - [TrueNorth API Au Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-business-days-api/) — The Au Business Days API from TrueNorth API — 1 operation(s) for au business days.
 - [TrueNorth API Au Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-business-number-api/) — The Au Business Number API from TrueNorth API — 1 operation(s) for au business number.
@@ -91,6 +91,12 @@ Everything profiled for TrueNorth API is published on APIs.io rather than in thi
 - [TrueNorth API Shipping Check API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-shipping-check-api/) — The Shipping Check API from TrueNorth API — 1 operation(s) for shipping check.
 - [TrueNorth API Tax Categories API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-tax-categories-api/) — The Tax Categories API from TrueNorth API — 1 operation(s) for tax categories.
 - [TrueNorth API Validate Address API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-validate-address-api/) — The Validate Address API from TrueNorth API — 1 operation(s) for validate address.
+- [TrueNorth API Us Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-business-days-api/) — The Us Business Days API from TrueNorth API — 1 operation(s) for us business days.
+- [TrueNorth API Us Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-business-number-api/) — The Us Business Number API from TrueNorth API — 1 operation(s) for us business number.
+- [TrueNorth API Us Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-holidays-api/) — The Us Holidays API from TrueNorth API — 1 operation(s) for us holidays.
+- [TrueNorth API Us Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-payroll-api/) — The Us Payroll API from TrueNorth API — 1 operation(s) for us payroll.
+- [TrueNorth API Us Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-postal-code-api/) — The Us Postal Code API from TrueNorth API — 1 operation(s) for us postal code.
+- [TrueNorth API Us Sales Tax API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-sales-tax-api/) — The Us Sales Tax API from TrueNorth API — 1 operation(s) for us sales tax.
 
 ### Published properties
 
@@ -125,6 +131,7 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://truenorthapi.ca)
+- [Documentation](https://truenorthapi.ca/endpoints)
 - [Getting started](https://truenorthapi.ca/services)
 - [Pricing](https://truenorthapi.ca/pricing)
 - [Terms of service](https://truenorthapi.ca/terms)
@@ -132,23 +139,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.3** — thin · rubric 0.28.0 · scored 2026-11-16
+**Kin Score 37.2** — thin · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 42.6 |
-| Contract governance | 65.5 |
+| Discoverability | 65.0 |
+| Contract quality | 45.7 |
+| Contract governance | 31.8 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 11.9 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 51.1 |
 
-**Agent readiness 28.3** — agent-aware
+**Agent readiness 24.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
@@ -160,7 +167,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
-| Agent Card | — |
+| Agent Card | near-conformant (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
