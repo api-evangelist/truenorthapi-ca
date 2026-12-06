@@ -64,39 +64,63 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TrueNorth API provides business data for Canada and Australia through a single key, covering payroll, sales tax, GST, holidays, business days, postal codes, and business number validation. The service offers 1,000 free credits on registration, with pay‑per‑answer pricing and no credit‑card required. It includes endpoints for payroll calculation, tax classification, holiday calendars, postcode intelligence, ABN validation, and address checks, all accessible via a REST API.
+TrueNorth API answers business questions for Canada, Australia and the United States in one REST API: payroll deductions and withholding, sales tax and GST, product tax classification, statutory holidays and business days, postal code and ZIP code lookup, business number, ABN and EIN validation, address and shipping checks, and cross-border services such as place of supply, filing deadlines, excise and treaty withholding rates, e-invoicing mandates and customs duty rates. Keys are country scoped (Canada, Australia, United States) and draw from one shared credit balance, one credit per successful answer, with the remaining balance returned in the X-Credits-Remaining header. The same services are exposed as tools on a remote Model Context Protocol server over Streamable HTTP, called with the caller's own TrueNorth key.
 
-**Areas:** Company · Business · Payroll · Tax · Canada · Australia
+**Areas:** Company · Business · Payroll · Tax · Canada · Australia · United States
 
 ## TrueNorth API on APIs.io
 
 Everything profiled for TrueNorth API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/truenorthapi-ca/](https://apis.io/providers/truenorthapi-ca/)** — or go straight to one of the APIs or properties below.
 
-### APIs (23)
+### APIs (47)
 
-- [TrueNorth API Au Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-business-days-api/) — The Au Business Days API from TrueNorth API — 1 operation(s) for au business days.
-- [TrueNorth API Au Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-business-number-api/) — The Au Business Number API from TrueNorth API — 1 operation(s) for au business number.
-- [TrueNorth API Au Classify Product API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-classify-product-api/) — The Au Classify Product API from TrueNorth API — 1 operation(s) for au classify product.
-- [TrueNorth API Au Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-holidays-api/) — The Au Holidays API from TrueNorth API — 1 operation(s) for au holidays.
-- [TrueNorth API Au Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-payroll-api/) — The Au Payroll API from TrueNorth API — 1 operation(s) for au payroll.
-- [TrueNorth API Au Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-postal-code-api/) — The Au Postal Code API from TrueNorth API — 1 operation(s) for au postal code.
-- [TrueNorth API Au Tax Categories API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-tax-categories-api/) — The Au Tax Categories API from TrueNorth API — 1 operation(s) for au tax categories.
-- [TrueNorth API Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-business-days-api/) — The Business Days API from TrueNorth API — 1 operation(s) for business days.
-- [TrueNorth API Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-business-number-api/) — The Business Number API from TrueNorth API — 1 operation(s) for business number.
-- [TrueNorth API Calculate Tax API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-calculate-tax-api/) — The Calculate Tax API from TrueNorth API — 1 operation(s) for calculate tax.
-- [TrueNorth API Classify Product API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-classify-product-api/) — The Classify Product API from TrueNorth API — 1 operation(s) for classify product.
-- [TrueNorth API Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-holidays-api/) — The Holidays API from TrueNorth API — 1 operation(s) for holidays.
-- [TrueNorth API Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-payroll-api/) — The Payroll API from TrueNorth API — 1 operation(s) for payroll.
-- [TrueNorth API Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-postal-code-api/) — The Postal Code API from TrueNorth API — 1 operation(s) for postal code.
-- [TrueNorth API Shipping Check API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-shipping-check-api/) — The Shipping Check API from TrueNorth API — 1 operation(s) for shipping check.
-- [TrueNorth API Tax Categories API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-tax-categories-api/) — The Tax Categories API from TrueNorth API — 1 operation(s) for tax categories.
-- [TrueNorth API Validate Address API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-validate-address-api/) — The Validate Address API from TrueNorth API — 1 operation(s) for validate address.
-- [TrueNorth API Us Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-business-days-api/) — The Us Business Days API from TrueNorth API — 1 operation(s) for us business days.
-- [TrueNorth API Us Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-business-number-api/) — The Us Business Number API from TrueNorth API — 1 operation(s) for us business number.
-- [TrueNorth API Us Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-holidays-api/) — The Us Holidays API from TrueNorth API — 1 operation(s) for us holidays.
-- [TrueNorth API Us Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-payroll-api/) — The Us Payroll API from TrueNorth API — 1 operation(s) for us payroll.
-- [TrueNorth API Us Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-postal-code-api/) — The Us Postal Code API from TrueNorth API — 1 operation(s) for us postal code.
-- [TrueNorth API Us Sales Tax API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-sales-tax-api/) — The Us Sales Tax API from TrueNorth API — 1 operation(s) for us sales tax.
+- [TrueNorth API Answer Receipt API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-answer-receipt-api/) — A verifiable receipt for an answer already given. Returns the server's own ledger record for a charged call, identified by the ledger entry id shown in the…
+- [TrueNorth API Au Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-business-days-api/) — Australian business day calculations. Whether a date is a business day in a state, the next business day, adding business days, and counts over a range. A…
+- [TrueNorth API Au Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-business-number-api/) — ABN validation with live register lookup. Validates an Australian business number. The ABN status, entity name, and GST registration are read from the…
+- [TrueNorth API Au Classify Product API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-classify-product-api/) — Classify a product or service for Australian GST. Send a plain description and get back the Australian GST treatment, the rate, and whether input credits…
+- [TrueNorth API Au Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-holidays-api/) — Australian public holidays. Public holidays for Australia by state and territory, for a given year.
+- [TrueNorth API Au Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-payroll-api/) — Australian payroll calculator. PAYG withholding, HELP repayments, a Medicare levy estimate, and the super guarantee for an Australian pay, weekly,…
+- [TrueNorth API Au Payroll Tax Threshold API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-payroll-tax-threshold-api/) — Australia state payroll tax thresholds and rates. The payroll tax threshold and rates for the 2026-27 financial year for every Australian state and…
+- [TrueNorth API Au Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-postal-code-api/) — Australian postcode intelligence. Suburbs, state, coordinates, and time zone for an Australian postcode. Also searches by suburb name.
+- [TrueNorth API Au Super Guarantee API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-super-guarantee-api/) — Australia super guarantee rate and payment deadlines. The superannuation guarantee as the Australian Taxation Office publishes it. The rate schedule (12…
+- [TrueNorth API Au Tax Categories API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-au-tax-categories-api/) — List the Australian GST treatments. The Australian GST treatments: taxable, GST free under Division 38, and input taxed under Division 40, each with its…
+- [TrueNorth API Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-business-days-api/) — Canadian business day calculations. Whether a date is a business day, the next business day, and business day counts over a range, by province.
+- [TrueNorth API Business Name Availability API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-business-name-availability-api/) — Business name register matches (Australia, live). A live match report against the Australian Business Register for a proposed business name, through the ABN…
+- [TrueNorth API Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-business-number-api/) — Canadian business number validation and lookup. Validates a Canadian business number or federal corporation number, and looks the corporation up by number…
+- [TrueNorth API Ca Business Register Status API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-ca-business-register-status-api/) — Canada federal corporation register status. Live register facts for a Canadian federal corporation, read at request time from Corporations Canada (ISED).…
+- [TrueNorth API Calculate Tax API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-calculate-tax-api/) — Calculate Canadian sales tax. Calculates GST, PST, HST, and QST for a purchase amount in any Canadian province or territory, applying the correct rules for…
+- [TrueNorth API Classify Product API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-classify-product-api/) — Classify a product description, Canada. Send a plain product description and get back the Canadian tax category, with a confidence score.
+- [TrueNorth API Commercial Late Payment Floor API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-commercial-late-payment-floor-api/) — Statutory interest floor on late business payments. The statutory interest a supplier can claim on a late business-to-business payment where a statute…
+- [TrueNorth API Coverage API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-coverage-api/) — What this server covers, and how it charges and refuses. The server's own coverage statement, compiled from its public OpenAPI spec and its scope lists. For…
+- [TrueNorth API Customs Duty Rate API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-customs-duty-rate-api/) — Published customs duty rate for a supplied tariff code. Reads the rate the official published tariff schedule prints for a tariff code the caller supplies,…
+- [TrueNorth API Einvoicing Mandate Status API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-einvoicing-mandate-status-api/) — E-invoicing mandate status by country. Whether e-invoicing is mandatory in a country, who must comply, the phased effective dates and the network or…
+- [TrueNorth API Employer Notice Required API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-employer-notice-required-api/) — Statutory minimum employer notice of termination by jurisdiction. The statutory minimum notice an employer must give when terminating employment, or pay…
+- [TrueNorth API Excise Rate API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-excise-rate-api/) — Federal excise duty rates for Canada, the United States and Australia. The federal excise rates the authorities publish for fuel, alcohol and tobacco, from…
+- [TrueNorth API Filing Deadline API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-filing-deadline-api/) — Filing and payment deadlines for Canada, the United States and Australia. The standard deadline the tax authority publishes for a form, computed for the…
+- [TrueNorth API Food Premises Rating API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-food-premises-rating-api/) — Latest official food premises inspection record by city. The latest food premises inspection record for establishments matching a name, read live at request…
+- [TrueNorth API Government Program Eligibility Screen API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-government-program-eligibility-screen-api/) — Screen a business against a program's published criteria, never a decision. A screen of a business's stated facts against the structural eligibility…
+- [TrueNorth API Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-holidays-api/) — Canadian public holidays. Statutory holidays for Canada, federal or by province and territory, for a given year.
+- [TrueNorth API Invoice Field Requirements API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-invoice-field-requirements-api/) — Mandatory tax invoice fields by country. The fields a tax invoice must carry in Canada, Australia and the United Kingdom, taken from the tax authority's own…
+- [TrueNorth API Paid Leave Minimum API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-paid-leave-minimum-api/) — Statutory minimum paid leave by jurisdiction. The statutory minimum paid leave in a jurisdiction, from its published employment standards or the Act itself.…
+- [TrueNorth API Payment Rail Business Day API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-payment-rail-business-day-api/) — Payment rail business day and cut-offs. Whether a payment can settle on a given date on a given payment rail, from the rail operator's own published…
+- [TrueNorth API Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-payroll-api/) — Canadian payroll calculator. Paycheque deductions for any province: income tax, CPP or QPP, and EI, with net pay, per pay period or annual.
+- [TrueNorth API Place Of Supply API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-place-of-supply-api/) — GST and VAT place of supply for cross border digital services. For a foreign supplier of digital or remote services, which country's tax applies in the…
+- [TrueNorth API Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-postal-code-api/) — Canadian postal code intelligence. City, province, and area intelligence for a Canadian postal code.
+- [TrueNorth API Professional Licence Status API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-professional-licence-status-api/) — Professional licence register status, ASIC financial registers. The licence register record for a name, read live at request time from the register extract…
+- [TrueNorth API Shipping Check API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-shipping-check-api/) — Shipping check for a Canadian postal code. Checks a Canadian postal code and returns what a seller needs for a shipping decision.
+- [TrueNorth API Statutory Interest Rate API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-statutory-interest-rate-api/) — Interest a tax authority charges on overdue tax, effective-dated. The statutory interest rate a tax authority charges on overdue tax, in the authority's own…
+- [TrueNorth API Tax Categories API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-tax-categories-api/) — List the Canadian product tax categories. Returns every Canadian product tax category code with its treatment.
+- [TrueNorth API Tax Fx Rate API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-tax-fx-rate-api/) — Tax purpose exchange rates published by the tax authorities. The average exchange rates the authorities themselves publish for tax conversions. The IRS…
+- [TrueNorth API Treaty Withholding API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-treaty-withholding-api/) — Treaty withholding rates between Canada, the United States, Australia and the United Kingdom. The maximum withholding rates the tax treaty allows the payer…
+- [TrueNorth API Us Business Days API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-business-days-api/) — United States business day calculations. Whether a date is a business day on the federal calendar, the next business day, adding business days, and counts…
+- [TrueNorth API Us Business Number API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-business-number-api/) — EIN validation. Validates an employer identification number by its nine digit format and its IRS campus prefix. An EIN has no check digit and no public…
+- [TrueNorth API Us Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-holidays-api/) — United States federal holidays. The 11 federal holidays for a given year, each with its observed date under the federal weekend rule.
+- [TrueNorth API Us Nexus API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-nexus-api/) — Economic nexus thresholds by state. The economic nexus test a state publishes for remote sellers. The dollar threshold, the transaction threshold where one…
+- [TrueNorth API Us Payroll API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-payroll-api/) — United States federal and state payroll. Federal and state payroll for one pay period. Income tax withholding per IRS Publication 15-T (2026), Social…
+- [TrueNorth API Us Postal Code API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-postal-code-api/) — United States ZIP code intelligence. Primary place, state, county, and coordinates for a five digit ZIP code, from open data covering 41,488 ZIP codes.
+- [TrueNorth API Us Sales Tax API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-sales-tax-api/) — Sales tax rate by ZIP code (36 states and the District of Columbia). Returns the combined destination sales tax rate for a ZIP code, or for a ZIP plus 4…
+- [TrueNorth API Us Sales Tax Holidays API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-us-sales-tax-holidays-api/) — Sales tax holiday windows by state. The sales tax holiday windows the states have published, with the eligible categories, the per item price caps and the…
+- [TrueNorth API Validate Address API](https://apis.io/apis/truenorthapi-ca/truenorthapi-ca-validate-address-api/) — Validate a Canadian street address. Validates a Canadian street address and returns a clear verdict with the corrected writing of the address when it checks…
 
 ### Published properties
 
@@ -134,23 +158,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://truenorthapi.ca/endpoints)
 - [Getting started](https://truenorthapi.ca/services)
 - [Pricing](https://truenorthapi.ca/pricing)
+- [Sign up](https://truenorthapi.ca/auth)
+- [Changelog](https://truenorthapi.ca/changelog)
 - [Terms of service](https://truenorthapi.ca/terms)
 - [Privacy policy](https://truenorthapi.ca/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 40.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 45.7 |
-| Contract governance | 31.8 |
-| Operational transparency | 0.0 |
+| Discoverability | 75.0 |
+| Contract quality | 47.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 51.1 |
+| Access clarity | 61.7 |
 
-**Agent readiness 24.8** — agent-aware
+**Agent readiness 26.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -176,6 +202,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 12.7** — Employment & Payroll
 
