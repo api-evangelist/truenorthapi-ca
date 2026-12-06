@@ -126,6 +126,12 @@ Everything profiled for TrueNorth API is published on APIs.io rather than in thi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [mcp](https://apis.io/servers/truenorthapi-ca/mcp/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
